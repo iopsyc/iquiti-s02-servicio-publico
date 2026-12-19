@@ -3,39 +3,250 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Red Comunitaria de Talleres Digitales</title>
-  <meta name="description" content="Talleres digitales gratuitos y comunitarios para aprender a usar internet, el celular y herramientas en línea.">
+  <title>Red Comunitaria de Talleres Digitales · Coyoacán y Mérida</title>
+  <meta name="description" content="Talleres digitales gratuitos y comunitarios para aprender a usar internet, el celular y herramientas en línea, en sedes de Coyoacán y Mérida.">
+  <meta name="theme-color" content="#1d3b6f">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <p>Red Comunitaria de Talleres Digitales</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="#talleres">Talleres</a></li>
-        <li><a href="#sedes">Sedes y horarios</a></li>
-        <li><a href="#preguntas">Preguntas</a></li>
-      </ul>
-    </nav>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__barra">
+      <a class="marca" href="#inicio">
+        <img src="img/logo.svg" width="40" height="40" alt="" class="marca__logo">
+        <span>Red Comunitaria de<br>Talleres Digitales</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="#talleres">Talleres</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#sedes">Sedes y horarios</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="boton boton--primario cabecera__cta" data-abrir-dialogo aria-haspopup="dialog">Pre-registro</button>
+    </div>
   </header>
 
-  <main>
-    <section>
-      <h1>Aprende tecnología en comunidad, gratis</h1>
-      <p>Talleres presenciales para personas de todas las edades: celular, internet seguro, trámites en línea y herramientas digitales básicas.</p>
-      <p><a href="#preregistro">Quiero pre-registrarme</a></p>
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="portada" aria-labelledby="titulo-portada">
+      <div class="contenedor portada__grid">
+        <div>
+          <p class="etiqueta">Servicio comunitario gratuito</p>
+          <h1 id="titulo-portada">Aprende tecnología en comunidad, gratis</h1>
+          <p class="portada__intro">Talleres presenciales para personas de todas las edades: celular, internet seguro, trámites en línea y herramientas digitales básicas. Con acompañamiento paciente y en grupos pequeños.</p>
+          <div class="portada__acciones">
+            <button type="button" class="boton boton--primario boton--grande" data-abrir-dialogo aria-haspopup="dialog">Quiero pre-registrarme</button>
+            <a class="boton boton--secundario boton--grande" href="#sedes">Consultar sedes y horarios</a>
+          </div>
+          <ul class="portada__datos" aria-label="Datos del servicio">
+            <li><strong>4</strong> talleres</li>
+            <li><strong>3</strong> sedes</li>
+            <li><strong>0 $</strong> de costo</li>
+          </ul>
+        </div>
+        <figure class="portada__figura">
+          <img src="img/taller.svg" width="480" height="380" alt="Ilustración de personas de distintas edades reunidas alrededor de una mesa con una computadora y un celular durante un taller">
+        </figure>
+      </div>
     </section>
 
-    <section id="talleres">
-      <h2>Talleres</h2>
-      <article>
-        <h3>Primeros pasos con el celular</h3>
-        <p>Llamadas, mensajes, fotos y aplicaciones útiles para el día a día.</p>
-      </article>
+    <section id="talleres" class="seccion" aria-labelledby="titulo-talleres">
+      <div class="contenedor">
+        <h2 id="titulo-talleres">Talleres</h2>
+        <p class="seccion__intro">Cada taller dura 90 minutos y no necesitas experiencia previa.</p>
+        <div class="cuadricula cuadricula--4">
+          <article class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">📱</span>
+            <h3>Primeros pasos con el celular</h3>
+            <p>Llamadas, mensajes, fotos y aplicaciones útiles para el día a día.</p>
+            <p class="tarjeta__nivel">Nivel: inicial</p>
+          </article>
+          <article class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">🛡️</span>
+            <h3>Internet seguro</h3>
+            <p>Contraseñas fuertes, reconocer mensajes fraudulentos y cuidar tu información.</p>
+            <p class="tarjeta__nivel">Nivel: inicial</p>
+          </article>
+          <article class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">🧾</span>
+            <h3>Trámites en línea</h3>
+            <p>Sacar citas, consultar servicios públicos y descargar documentos oficiales.</p>
+            <p class="tarjeta__nivel">Nivel: intermedio</p>
+          </article>
+          <article class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">💼</span>
+            <h3>Herramientas para emprender</h3>
+            <p>Hojas de cálculo sencillas, catálogos digitales y redes para tu negocio.</p>
+            <p class="tarjeta__nivel">Nivel: intermedio</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="seccion seccion--alterna" aria-labelledby="titulo-como">
+      <div class="contenedor">
+        <h2 id="titulo-como">Cómo funciona</h2>
+        <ol class="pasos">
+          <li>
+            <h3>Pre-regístrate</h3>
+            <p>Elige taller, sede y horario en el formulario. Solo pedimos un nombre o apodo.</p>
+          </li>
+          <li>
+            <h3>Confirma tu lugar</h3>
+            <p>La persona facilitadora de la sede te confirma el lugar antes del taller.</p>
+          </li>
+          <li>
+            <h3>Asiste y practica</h3>
+            <p>Trae tu celular o usa los equipos de la sede. Te llevas una guía impresa.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="sedes" class="seccion" aria-labelledby="titulo-sedes">
+      <div class="contenedor">
+        <h2 id="titulo-sedes">Sedes y horarios</h2>
+        <p class="seccion__intro">Sedes ficticias usadas para este proyecto de aprendizaje.</p>
+        <div class="tabla-contenedor" tabindex="0" role="region" aria-labelledby="titulo-sedes">
+          <table class="tabla">
+            <caption>Horarios semanales por sede</caption>
+            <thead>
+              <tr>
+                <th scope="col">Sede</th>
+                <th scope="col">Días</th>
+                <th scope="col">Horario</th>
+                <th scope="col">Talleres</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Casa de Cultura Comunitaria, Coyoacán</th>
+                <td>Martes y jueves</td>
+                <td>10:00 – 13:00</td>
+                <td>Celular, internet seguro</td>
+              </tr>
+              <tr>
+                <th scope="row">Biblioteca del Barrio, Coyoacán</th>
+                <td>Sábados</td>
+                <td>9:00 – 14:00</td>
+                <td>Trámites en línea</td>
+              </tr>
+              <tr>
+                <th scope="row">Centro Comunitario del Parque, Mérida</th>
+                <td>Miércoles y viernes</td>
+                <td>16:00 – 19:00</td>
+                <td>Celular, herramientas para emprender</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas" class="seccion seccion--alterna" aria-labelledby="titulo-preguntas">
+      <div class="contenedor contenedor--angosto">
+        <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+        <details class="pregunta">
+          <summary>¿Tiene algún costo?</summary>
+          <p>No. Todos los talleres son gratuitos y los materiales están incluidos.</p>
+        </details>
+        <details class="pregunta">
+          <summary>¿Necesito llevar mi propio equipo?</summary>
+          <p>No es obligatorio. Cada sede cuenta con algunos equipos y puedes traer tu celular.</p>
+        </details>
+        <details class="pregunta">
+          <summary>¿Hay talleres para personas mayores?</summary>
+          <p>Sí. Los grupos son pequeños y el ritmo se adapta a cada persona.</p>
+        </details>
+        <details class="pregunta">
+          <summary>¿Qué datos piden en el pre-registro?</summary>
+          <p>Solo un nombre o apodo, el taller, la sede y el horario. En esta versión de demostración nada se envía ni se guarda.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="seccion llamada" aria-labelledby="titulo-llamada">
+      <div class="contenedor llamada__caja">
+        <h2 id="titulo-llamada">¿Lista o listo para empezar?</h2>
+        <p>Aparta tu lugar en el próximo taller. Puedes hacerlo con el teclado, sin mouse.</p>
+        <button type="button" class="boton boton--claro boton--grande" data-abrir-dialogo aria-haspopup="dialog">Pre-registrarme ahora</button>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Servicio ficticio creado como proyecto de aprendizaje.</p>
+  <footer class="pie">
+    <div class="contenedor pie__grid">
+      <p><strong>Red Comunitaria de Talleres Digitales</strong> · Coyoacán y Mérida</p>
+      <p>Servicio ficticio creado como proyecto de aprendizaje de la Academia Iquiti.</p>
+    </div>
   </footer>
+
+  <dialog id="dialogo-preregistro" class="dialogo" aria-labelledby="titulo-dialogo" aria-describedby="aviso-dialogo">
+    <form id="form-preregistro" class="formulario" novalidate>
+      <div class="dialogo__encabezado">
+        <h2 id="titulo-dialogo">Pre-registro a un taller</h2>
+        <button type="button" class="dialogo__cerrar" data-cerrar-dialogo aria-label="Cerrar el formulario de pre-registro">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <p id="aviso-dialogo" class="formulario__aviso">Demostración: los datos no se envían ni se guardan. No escribas datos personales sensibles.</p>
+
+      <div class="campo">
+        <label for="nombre">Nombre o apodo</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="off" maxlength="40" required aria-describedby="error-nombre">
+        <p class="campo__error" id="error-nombre"></p>
+      </div>
+
+      <div class="campo">
+        <label for="taller">Taller</label>
+        <select id="taller" name="taller" required aria-describedby="error-taller">
+          <option value="">Elige un taller</option>
+          <option>Primeros pasos con el celular</option>
+          <option>Internet seguro</option>
+          <option>Trámites en línea</option>
+          <option>Herramientas para emprender</option>
+        </select>
+        <p class="campo__error" id="error-taller"></p>
+      </div>
+
+      <div class="campo">
+        <label for="sede">Sede</label>
+        <select id="sede" name="sede" required aria-describedby="error-sede">
+          <option value="">Elige una sede</option>
+          <option>Casa de Cultura Comunitaria, Coyoacán</option>
+          <option>Biblioteca del Barrio, Coyoacán</option>
+          <option>Centro Comunitario del Parque, Mérida</option>
+        </select>
+        <p class="campo__error" id="error-sede"></p>
+      </div>
+
+      <fieldset class="campo campo--grupo">
+        <legend>Horario preferido</legend>
+        <label class="opcion"><input type="radio" name="horario" value="Mañana" required> Mañana</label>
+        <label class="opcion"><input type="radio" name="horario" value="Tarde"> Tarde</label>
+        <label class="opcion"><input type="radio" name="horario" value="Fin de semana"> Fin de semana</label>
+        <p class="campo__error" id="error-horario"></p>
+      </fieldset>
+
+      <p id="estado-formulario" class="formulario__estado" role="status" aria-live="polite"></p>
+
+      <div class="formulario__acciones">
+        <button type="submit" class="boton boton--primario">Enviar pre-registro</button>
+        <button type="button" class="boton boton--secundario" data-cerrar-dialogo>Cancelar</button>
+      </div>
+    </form>
+
+    <div id="confirmacion" class="confirmacion" hidden>
+      <h2 id="titulo-confirmacion" tabindex="-1">¡Pre-registro recibido!</h2>
+      <p id="texto-confirmacion"></p>
+      <p class="formulario__aviso">Recuerda: es una demostración; no se guardó ningún dato.</p>
+      <button type="button" class="boton boton--primario" data-cerrar-dialogo>Cerrar</button>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
