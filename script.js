@@ -25,7 +25,7 @@
         const valor = campo.value.trim();
         if (valor === "") return "Escribe un nombre o apodo.";
         if (valor.length < 2) return "El nombre o apodo debe tener al menos 2 caracteres.";
-        if (!/^[p{L}p{M} .'-]+$/u.test(valor)) return "Usa solo letras, espacios, puntos o guiones.";
+        if (!/^[\p{L}\p{M} .'-]+$/u.test(valor)) return "Usa solo letras, espacios, puntos o guiones.";
         return "";
       },
     },
@@ -91,6 +91,24 @@
 
   botonesAbrir.forEach((boton) => boton.addEventListener("click", abrir));
   botonesCerrar.forEach((boton) => boton.addEventListener("click", cerrar));
+
+  // Refuerzo del foco: si Tab llega al final del diálogo, vuelve al inicio (y al revés con Shift+Tab).
+  dialogo.addEventListener("keydown", (evento) => {
+    if (evento.key !== "Tab") return;
+    const visibles = Array.from(
+      dialogo.querySelectorAll("button, input, select, textarea, a[href], summary, [tabindex]")
+    ).filter((el) => !el.disabled && el.tabIndex >= 0 && el.offsetParent !== null);
+    if (visibles.length === 0) return;
+    const primero = visibles[0];
+    const ultimo = visibles[visibles.length - 1];
+    if (evento.shiftKey && document.activeElement === primero) {
+      evento.preventDefault();
+      ultimo.focus();
+    } else if (!evento.shiftKey && document.activeElement === ultimo) {
+      evento.preventDefault();
+      primero.focus();
+    }
+  });
 
   // Al cerrar (botón, Cancelar o Escape) el foco vuelve al botón que abrió el diálogo.
   dialogo.addEventListener("close", () => {
